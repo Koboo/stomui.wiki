@@ -19,7 +19,9 @@
 
 ### Repository
 
-This library is hosted on [maven central](https://mvnrepository.com/artifact/eu.koboo/minestom-invue).
+This library is hosted on maven central.
+
+**Note:** You can find the [latest version here](https://mvnrepository.com/artifact/eu.koboo/minestom-invue).
 
 ### Maven
 
@@ -29,7 +31,7 @@ _Adding dependency in Maven:_
 <dependency>
     <groupId>eu.koboo</groupId>
     <artifactId>minestom-invue</artifactId>
-    <version>1.0.0</version>
+    <version>${version}</version>
 </dependency>
 ````
 
@@ -38,7 +40,7 @@ _Adding dependency in Maven:_
 _Adding dependency in Gradle (Groovy):_
 
 ````groovy
-implementation 'eu.koboo:minestom-invue:1.0.0'
+implementation "eu.koboo:minestom-invue:${version}"
 ````
 
 ## Getting started
