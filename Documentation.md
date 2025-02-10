@@ -17,7 +17,29 @@
 
 ## Installation
 
-_TBD_
+### Repository
+
+This library is hosted on [maven central](https://mvnrepository.com/artifact/eu.koboo/minestom-invue).
+
+### Maven
+
+_Adding dependency in Maven:_
+
+````xml
+<dependency>
+    <groupId>eu.koboo</groupId>
+    <artifactId>minestom-invue</artifactId>
+    <version>1.0.0</version>
+</dependency>
+````
+
+### Gradle
+
+_Adding dependency in Gradle (Groovy):_
+
+````groovy
+implementation 'eu.koboo:minestom-invue:1.0.0'
+````
 
 ## Getting started
 
