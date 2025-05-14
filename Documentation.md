@@ -52,12 +52,42 @@ implementation "eu.koboo:stomui:${version}"
 
 ## Getting started
 
-_TBD_
+To use `stomui` you have to create a `ViewRegistry` using the following calls:
 
-## Create your first `ViewComponent`
+```java
+// Creates a new ViewRegistry instance to use
+ViewRegistry viewRegistry = MinestomUI.create();
 
-_TBD_
+// Registers the listeners of stomui on the Minestom Server
+viewRegistry.enable();
 
-## Open your `ViewComponent`
 
-_TBD_
+// You could also disable the created ViewRegistry (e.g. on shutdown to cleanup safely)
+viewRegistry.disable();
+```
+
+## Create your first `ViewProvider`
+
+If you want to open anything to a `Player` you have to create a `ViewProvider` first.
+
+```java
+public class MyViewProvider extends ViewProvider {
+  
+  public MyViewProvider(ViewRegistry viewRegistry) {
+    super(registry, ViewBuilder.of(ViewType.SIZE_6_X_9)
+      .title("MyMiniMessageTitle"));
+  }
+}
+```
+
+## Open your `ViewProvider`
+
+Now you can create a new instance of `MyViewProvider` and open it to any `Player`.
+
+```java
+ViewRegistry viewRegistry = YOUR_VIEW_REGISTRY_INSTANCE;
+Player player = ANY_MINESTOM_PLAYER;
+
+MyViewProvider myViewProvider = new MyViewProvider(viewRegistry);
+myViewProvider.open(player);
+```
